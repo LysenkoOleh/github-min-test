@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\web\\controllers\\servicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\web\\controllers\\servicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\web\\controllers\\productioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\web\\controllers\\productioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\application\\services\\productionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\application\\services\\productionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\infastracture\\repositories\\productionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\infastracture\\repositories\\productionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\application\\contracts\\productiondtos\\productionresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\application\\contracts\\productiondtos\\productionresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\application\\contracts\\productiondtos\\productionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\application\\contracts\\productiondtos\\productionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\infastracture\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\infastracture\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\infastracture\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\infastracture\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\infastracture\\repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\infastracture\\repositories\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\web\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\web\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\application\\contracts\\stockdtos\\stockupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\application\\contracts\\stockdtos\\stockupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\domain\\interfaces\\repositoryinterfaces\\istockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\domain\\interfaces\\repositoryinterfaces\\istockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\application\\contracts\\logdtos\\logrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\application\\contracts\\logdtos\\logrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\domain\\interfaces\\repositoryinterfaces\\imanagerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\domain\\interfaces\\repositoryinterfaces\\imanagerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\infastracture\\persistence\\configurations\\cartconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\infastracture\\persistence\\configurations\\cartconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|c:\\users\\1\\source\\repos\\websitedatabase\\websitedatabase\\infastracture\\persistence\\configurations\\supplierconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176C8E92-1949-463E-BFE3-1FBE99494786}|WebsiteDatabase\\WebsiteDatabase.csproj|solutionrelative:websitedatabase\\infastracture\\persistence\\configurations\\supplierconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 774,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceController.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Web\\Controllers\\ServiceController.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Web\\Controllers\\ServiceController.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Web\\Controllers\\ServiceController.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Web\\Controllers\\ServiceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T23:01:34.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\ProductionRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Infastracture\\Repositories\\ProductionRepository.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\ProductionRepository.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Infastracture\\Repositories\\ProductionRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAtwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T22:15:21.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductionService.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Services\\ProductionService.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Application\\Services\\ProductionService.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Services\\ProductionService.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Application\\Services\\ProductionService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAlwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T22:14:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductionController.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Web\\Controllers\\ProductionController.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Web\\Controllers\\ProductionController.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Web\\Controllers\\ProductionController.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Web\\Controllers\\ProductionController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIAwwD4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T22:08:22.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionRequest.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionRequest.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionRequest.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T22:07:58.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Infastracture\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Infastracture\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAwH4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T18:55:36.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Infastracture\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Infastracture\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAA4wEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T18:10:36.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Web\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Web\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Web\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Web\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAwwOsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T09:38:39.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StockUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\StockDTOs\\StockUpdateRequest.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Application\\Contracts\\StockDTOs\\StockUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\StockDTOs\\StockUpdateRequest.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Application\\Contracts\\StockDTOs\\StockUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T11:27:42.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductionResponce.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionResponce.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionResponce.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionResponce.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Application\\Contracts\\ProductionDTOs\\ProductionResponce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T08:42:17.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IStockRepository.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IStockRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IStockRepository.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IStockRepository.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IStockRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T12:08:19.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LogRequest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\LogDTOs\\LogRequest.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Application\\Contracts\\LogDTOs\\LogRequest.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Application\\Contracts\\LogDTOs\\LogRequest.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Application\\Contracts\\LogDTOs\\LogRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T18:35:50.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IManagerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IManagerRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IManagerRepository.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IManagerRepository.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Domain\\Interfaces\\RepositoryInterfaces\\IManagerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T20:38:43.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Infastracture\\Repositories\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Repositories\\AdminRepository.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Infastracture\\Repositories\\AdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T17:00:38.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\CartConfiguration.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\CartConfiguration.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\CartConfiguration.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\CartConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAvwAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T17:09:48.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SupplierConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\SupplierConfiguration.cs",
+              "RelativeDocumentMoniker": "WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\SupplierConfiguration.cs",
+              "ToolTip": "C:\\Users\\1\\source\\repos\\WebsiteDatabase\\WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\SupplierConfiguration.cs",
+              "RelativeToolTip": "WebsiteDatabase\\Infastracture\\Persistence\\Configurations\\SupplierConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T17:10:18.908Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 49,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@WebsiteDatabase_HostAddress = http://localhost:5204
+
+GET {{WebsiteDatabase_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
